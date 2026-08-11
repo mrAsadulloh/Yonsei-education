@@ -1,0 +1,395 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #17233d;
+    background: #fff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* =====================
+   HEADER
+===================== */
+
+header {
+    height: 80px;
+    background: white;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #1647a5;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #333;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #1647a5;
+}
+
+
+/* =====================
+   HERO
+===================== */
+
+.course-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.course-hero .container {
+    padding: 70px 0;
+}
+
+.course-hero span {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.course-hero h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin: 15px 0 20px;
+}
+
+.course-hero p {
+    max-width: 650px;
+    font-size: 19px;
+    color: #e5edff;
+    margin-bottom: 30px;
+}
+
+
+/* Kurslar uchun ranglar */
+
+.english {
+    background: linear-gradient(
+        135deg,
+        #1647a5,
+        #4382e8
+    );
+}
+
+.russian {
+    background: linear-gradient(
+        135deg,
+        #762d91,
+        #b64bc9
+    );
+}
+
+.korean {
+    background: linear-gradient(
+        135deg,
+        #c83232,
+        #ef6666
+    );
+}
+
+.programming {
+    background: linear-gradient(
+        135deg,
+        #101828,
+        #344054
+    );
+}
+
+.trading {
+    background: linear-gradient(
+        135deg,
+        #087443,
+        #16a765
+    );
+}
+
+.logistics {
+    background: linear-gradient(
+        135deg,
+        #b45309,
+        #f59e0b
+    );
+}
+
+
+/* =====================
+   BUTTON
+===================== */
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #1647a5;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+
+/* =====================
+   SECTION
+===================== */
+
+.section {
+    padding: 100px 0;
+}
+
+.title {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.title span {
+    color: #1647a5;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.title h2 {
+    font-size: 38px;
+    margin-top: 10px;
+}
+
+
+/* =====================
+   INFO BOX
+===================== */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.box {
+    padding: 35px;
+    background: #f5f8ff;
+    border-radius: 15px;
+    border: 1px solid #e3eaf7;
+    transition: .3s;
+}
+
+.box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.box h3 {
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.box p {
+    color: #718096;
+}
+
+
+/* =====================
+   PROGRAM
+===================== */
+
+.program {
+    padding: 100px 0;
+    background: #f5f8ff;
+}
+
+.levels {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.levels > div {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.levels > div:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.08);
+}
+
+.levels strong {
+    color: #1647a5;
+    font-size: 30px;
+}
+
+.levels h3 {
+    margin: 10px 0;
+}
+
+.levels p {
+    color: #718096;
+}
+
+
+/* =====================
+   CONTACT
+===================== */
+
+.contact {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #718096;
+    margin-bottom: 30px;
+}
+
+.contact .btn {
+    background: #1647a5;
+    color: white;
+}
+
+.back {
+     display: block;
+    margin-top: 35px;
+    color: #1647a5;
+    font-weight: bold;
+}
+
+
+/* =====================
+   FOOTER
+===================== */
+
+footer {
+    padding: 30px;
+    background: #111c32;
+    color: #9aa8c0;
+    text-align: center;
+}
+
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media (max-width: 900px) {
+
+    .course-hero h1 {
+        font-size: 48px;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .levels {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .course-hero {
+        min-height: 500px;
+    }
+
+    .course-hero h1 {
+        font-size: 38px;
+    }
+
+    .course-hero p {
+        font-size: 16px;
+    }
+
+    .section,
+    .program,
+    .contact {
+        padding: 70px 0;
+    }
+
+    .title h2 {
+        font-size: 30px;
+    }
+
+    .info-grid,
+    .levels {
+        grid-template-columns: 1fr;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+    }
+}
